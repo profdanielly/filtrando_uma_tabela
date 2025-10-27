@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filtrando Tabelas - Aula 107 e 108</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Filtrando Tabelas com JavaScript</h1>
+    <p>Exemplo prático baseado nas Aulas 107 e 108 de Programação Front-End</p>
+  </header>
+
+  <section class="filtro">
+    <label for="searchInput">Digite para filtrar:</label>
+    <input type="text" id="searchInput" placeholder="Buscar cliente, cidade, estado...">
+  </section>
+
+  <section class="tabela-container">
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>Cidade</th>
+          <th>Estado</th>
+          <th>Total de Compras</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Lucas Silva</td><td>São Paulo</td><td>SP</td><td>R$ 2.500,00</td></tr>
+        <tr><td>Maria Souza</td><td>Rio de Janeiro</td><td>RJ</td><td>R$ 1.200,00</td></tr>
+        <tr><td>João Pedro</td><td>Belo Horizonte</td><td>MG</td><td>R$ 3.750,00</td></tr>
+        <tr><td>Renata Lima</td><td>Curitiba</td><td>PR</td><td>R$ 980,00</td></tr>
+        <tr><td>Carlos Mendes</td><td>Recife</td><td>PE</td><td>R$ 4.300,00</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p>Desenvolvido para o curso Técnico em Desenvolvimento de Sistemas • © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
